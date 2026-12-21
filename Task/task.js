@@ -74,4 +74,31 @@ let c=10;
 let d=Math.min(a,b,c);
 console.log(d);
 
+//*6.1]Without Using Built-in function find the largest number.
+let a1=100;
+let b1=500;
+let c1=10237983984;
+if(a1>b1 && a1>c1)
+    {
+        console.log(`${a1} is greatest`)
+    }
+    if(b1>c1 && b1>a1)
+    {
+        console.log(`${b1} is greatest`)
+    }
+    if(c1>a1 && c1>b1)
+    {
+        console.log(`${c1} is greatest`)
+    }
+
+    //*7]Find a factorial of a number.
+   let fact=1;
+   let number=5;
+   for(let i=number;i>=1;i--)
+    {
+        fact=fact*i;
+   }
+   console.log(fact);
+   
+
 

@@ -30,3 +30,48 @@ word[1]=word[1].split("").reverse().join("");
 console.log(word[1]);
 result=word.join(" ");
 console.log(result);
+
+//*3]Reverse a number.
+let num=1234
+let num1=num.toString().split("").reverse().join("");
+console.log(num1);
+//*4]Check the number is even or Odd.
+function check(a){
+    if(a%2==0){
+        console.log(`${a} is an Even number`)
+    }
+    else{
+        console.log(`${a} is not an Even number`)
+    }
+}
+check(6);
+
+//*5]Check the given number is prime or not.
+let no=5;
+let count=0;
+for(let i=no;i>=1;i--)
+    {
+        if (no%i==0)
+            {
+                count++
+            }
+            
+    }
+if(count===2)
+    {
+        console.log(`${no} is a prime number`)
+    }
+else
+    {
+        console.log(`${no} is not a prime number`)
+    }
+
+
+//*6]Largest number among Three numbers.
+let a=100;
+let b=500;
+let c=10;
+let d=Math.min(a,b,c);
+console.log(d);
+
+

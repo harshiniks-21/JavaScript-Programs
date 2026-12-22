@@ -99,6 +99,32 @@ if(a1>b1 && a1>c1)
         fact=fact*i;
    }
    console.log(fact);
-   
+
+    //*8]Check whether a string is a palindrome.
+   let string1="KANAKA";
+   let rev1="";
+   for(let i=string1.length-1;i>=0;i--)
+   {
+    rev1=rev1+string1.charAt(i);
+   }
+   if(rev1===string1){
+    console.log(`${string1} is a Palidrome`);
+   }
+   else{
+        console.log(`${string1} is not a Palidrome`);
+   }
+   console.log(rev1)
+
+   //*9]Reverse a number without converting it into a string.
+   let given_num=12345;
+   let reversed_num=0
+   while(given_num!=0){
+    let no=given_num%10;
+    reversed_num=reversed_num*10+no;
+    given_num=Math.floor(given_num / 10);//?
+   }
+   console.log(reversed_num);
+
+
 
 

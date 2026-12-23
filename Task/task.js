@@ -125,6 +125,29 @@ if(a1>b1 && a1>c1)
    }
    console.log(reversed_num);
 
+//*10]Count vowels and consonants in a string.
+   let str="Harshini"
+   let vowel=0;
+   let consonent=0;
+   const lowercase=str.toLowerCase();
+   const Vowellist="aeiou";
+   for(let char of lowercase)
+    {
+        if(char>="a" && char<="z")
+            {
+                if(Vowellist.includes(char))
+                {
+                    vowel++;
+                }
+                else{
+                    consonent++;
+                }
+        }
+   }
+   console.log(vowel);
+   console.log(consonent);
+
+
 
 
 

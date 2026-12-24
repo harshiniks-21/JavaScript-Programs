@@ -147,6 +147,17 @@ if(a1>b1 && a1>c1)
    console.log(vowel);
    console.log(consonent);
 
+   //*11]Check the number is even or odd.
+   function even(a){
+        if(a%2==0){
+            console.log(`${a} is an Even Number`);
+        }
+        else{
+            console.log(`${a} is not an Even Number`);
+        }
+   }
+   even(5);
+   even(6);
 
 
 

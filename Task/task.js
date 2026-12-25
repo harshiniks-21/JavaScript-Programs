@@ -158,7 +158,17 @@ if(a1>b1 && a1>c1)
    }
    even(5);
    even(6);
+   //*12]Remove Duplicate Character from a String.
+   const stringg="ONION";
+   let rev_str="";
+   const low_stringg=stringg.toLowerCase();
+   for(let i=0;i<=low_stringg.length();i++)
+    {
+        if(low_stringg.includes(rev_str))
+        {
+            
+        }
 
-
+   }
 
 

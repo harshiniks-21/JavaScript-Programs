@@ -178,9 +178,23 @@ if(a1>b1 && a1>c1)
    }
    console.log(occ_count);
 
+   //* 14].Find duplicate characters in a string.
+   let dup="programming";
+   let dup_count={};
 
-  
+   for( let char of dup){
+        if(dup_count[char]){
+            dup_count[char]++;   
+        }
+        else
+        {
+            dup_count[char]=1;
+        }
+    }
+        for(let charr in dup_count){
+            if(dup_count[charr]>1){
+                    console.log(charr);
 
-
-
-
+            }
+        }
+   

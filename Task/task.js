@@ -159,16 +159,12 @@ if(a1>b1 && a1>c1)
    even(5);
    even(6);
    //*12]Remove Duplicate Character from a String.
-//    const stringg="ONION";
-//    let rev_str="";
-//    const low_stringg=stringg.toLowerCase();
-//    for(let i=0;i<=low_stringg.length();i++)
-//     {
-//         if(low_stringg.includes(rev_str))
-//         {
-            
-//         }
-//    }
+     let strring = "programming";
+
+     let resultt = [...new Set(strring)].join("");
+
+      console.log(resultt);
+   //?o/p=>progamin
    //*13].Count the occurrence of each character in a string
    let occ_String="HARSHINI"
    let occ_count={}
@@ -181,6 +177,8 @@ if(a1>b1 && a1>c1)
     }
    }
    console.log(occ_count);
+
+
   
 
 

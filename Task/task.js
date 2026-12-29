@@ -125,7 +125,7 @@ if(a1>b1 && a1>c1)
    while(given_num!=0){
     let no=given_num%10;
     reversed_num=reversed_num*10+no;
-    given_num=Math.floor(given_num / 10);//?
+    given_num=Math.floor(given_num / 10);
    }
    console.log(reversed_num);
 

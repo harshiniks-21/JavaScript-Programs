@@ -13,6 +13,10 @@ console.log(t);
 let s1="Java Programming";
 let t1=s1.split(" ").reverse().join(" ");
 console.log(t1);
+//gnimmargorP avaJ
+let t2=s1.split("").reverse().join("");
+console.log(t2);
+
 
 //*2.2]Reverse a string without using inbuilt methods.
 let string="Harshini"

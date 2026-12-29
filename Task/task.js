@@ -201,4 +201,12 @@ if(a1>b1 && a1>c1)
 
             }
         }
-   
+        //*15].Check whether two strings are anagrams.
+        let str01="listen"
+        let str02="silent"
+        let res01=str01.split("").sort().join("");
+        let res02=str02.split("").sort().join("");
+        if(res01===res02){
+            console.log('Both the strings are Anagram')
+        }
+        

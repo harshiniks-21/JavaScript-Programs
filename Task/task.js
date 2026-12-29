@@ -75,7 +75,7 @@ else
 let a=100;
 let b=500;
 let c=10;
-let d=Math.min(a,b,c);
+let d=Math.max(a,b,c);
 console.log(d);
 
 //*6.1]Without Using Built-in function find the largest number.

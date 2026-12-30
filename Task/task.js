@@ -34,6 +34,20 @@ word[1]=word[1].split("").reverse().join("");
 console.log(word[1]);
 result=word.join(" ");
 console.log(result);
+//*2.4]Read one sentence and reverse the characters inside every word, keeping the words themselves in their original order.
+// * This is not the same as reversing the order of the words: the first word stays first, it is only spelled backwards.
+let sentence="Automation Testing Rocks";
+let m=sentence.split(" ");
+for (let i = 0; i < m.length; i++) {
+    m[i] = m[i].split("").reverse().join("");
+}
+// m[0]=m[0].split("").reverse().join("");
+// m[1]=m[1].split("").reverse().join("");
+// m[2]=m[2].split("").reverse().join("");
+let z1=m.join(" ");
+console.log(z1);
+
+
 
 //*3]Reverse a number.
 let num=1234

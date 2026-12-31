@@ -18,6 +18,7 @@ let t2=s1.split("").reverse().join("");
 console.log(t2);
 
 
+
 //*2.2]Reverse a string without using inbuilt methods.
 let string="Harshini"
 let rev="";
